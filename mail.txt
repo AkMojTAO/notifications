@@ -1,1 +1,2 @@
 RSB-9: email templates (1795696632844105100)
+RSB-6: send receipts (1795696633204315500)
